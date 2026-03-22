@@ -1,0 +1,230 @@
+{
+  "main": {
+    "id": "4a644ee5fb3a9d97",
+    "type": "split",
+    "children": [
+      {
+        "id": "3f3710c63ca69885",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c44f95f7b7bb3288",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          },
+          {
+            "id": "c9891fbf181bf230",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "staging/Modelagem/Modulo template.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Modulo template"
+            }
+          },
+          {
+            "id": "74cdf3df299996c7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "staging/Descrição projeto.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Descrição projeto"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a5f22028d1ecfe2d",
+    "type": "split",
+    "children": [
+      {
+        "id": "0d61cec883cdef67",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "19e6d40763964471",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "79af6eb7b4f110b5",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "82ade7ea239cb87b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5b025b30537dee58",
+    "type": "split",
+    "children": [
+      {
+        "id": "bfac5cb8c1b8beb8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5d1c22e17c54f380",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "staging/Descrição projeto.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para Descrição projeto"
+            }
+          },
+          {
+            "id": "fdd4bdc0e192cfd0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "staging/Descrição projeto.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para Descrição projeto"
+            }
+          },
+          {
+            "id": "5c4330de20747e11",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "263d2aa8698ac170",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "5985a4e854e3cf6b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "staging/Descrição projeto.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de Descrição projeto"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "19e6d40763964471",
+  "lastOpenFiles": [
+    "code/template/src/main/kotlin/com/easyroutine/template/model/mutators/GoalMutator.kt",
+    "code/template/src/main/kotlin/com/easyroutine/template/model/mutators/BlockMutator.kt",
+    "code/template/src/main/kotlin/com/easyroutine/template/model/mutators",
+    "code/template/src/main/kotlin/com/easyroutine/template/model/ids/GoalIdGenerator.kt",
+    "code/template/src/main/kotlin/com/easyroutine/template/model/ids/BlockIdGenerator.kt",
+    "code/template/src/main/kotlin/com/easyroutine/template/model/ids",
+    "code/template/build/kotlin/compileKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab_i",
+    "code/template/build/kotlin/compileKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab_i.len",
+    "code/template/build/kotlin/compileKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream",
+    "code/template/build/kotlin/compileKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream.len",
+    "code/template/build/kotlin/compileKotlin/cacheable/caches-jvm/inputs/source-to-output.tab_i",
+    "staging/Explicação modulo calendar.md",
+    "staging/Descrição projeto.md",
+    "staging/Modelagem/Modulo template.md",
+    "staging/Modelagem/Modulo calendar.md",
+    "staging/Modelagem/Modulo sprint.md"
+  ]
+}
